@@ -4,14 +4,14 @@
 from __future__ import annotations
 
 from dataclasses import dataclass
-from typing import Dict, Iterable, List, Tuple
+from typing import Dict, Iterable, List
 
 import numpy as np
 
-from .elasticnet import ElasticNetModel, fit_elasticnet
-from .lasso import LassoModel, fit_lasso
+from .elasticnet import fit_elasticnet
+from .lasso import fit_lasso
 from .metrics import mse, r2_score, rmse
-from .ridge import RidgeModel, fit_ridge
+from .ridge import fit_ridge
 
 
 @dataclass
